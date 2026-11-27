@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ex="http://earth.google.com/kml/ext">
+<Document id="document">
+	<ex:extension>base64;CooBCoEBCn8KAggBEnkKdwokCiAKAwjQDxoHCNLtZRD_ASEAAAAAAADwPykAAAAAAAAAABgAEg8KCAitgO8HEP8BEKAfGAAaGgoHCP___wcQQBIICK2A7wcQ_wEYoB8gACgAIgkIARIFCP___wcqFwgBEggI____BxD_ARkAAAAAAADwPyAAEgQIARAA</ex:extension>
+	<name>Untitled KML file</name>
+	<gx:CascadingStyle kml:id="__managed_style_0173AFA28D43514DAAB8_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0173AFA28D43514DAAB8_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0173AFA28D43514DAAB8">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0173AFA28D43514DAAB8_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0173AFA28D43514DAAB8_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="027FD3CE1843514DAA7E">
+		<name>Loading point</name>
+		<LookAt>
+			<longitude>123.9320791575265</longitude>
+			<latitude>10.32649918357934</latitude>
+			<altitude>16.72737566629234</altitude>
+			<heading>355.6499851849646</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>505.7049480854039</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0173AFA28D43514DAAB8</styleUrl>
+		<Point>
+			<coordinates>123.9338271612933,10.32627487321107,2.966175882733244</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="039A987F9F43515074CC">
+		<name>Destination Point</name>
+		<LookAt>
+			<longitude>123.8958227632634</longitude>
+			<latitude>10.33943493358429</latitude>
+			<altitude>111.9531099311323</altitude>
+			<heading>355.6499472038205</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>681.8151158799448</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0173AFA28D43514DAAB8</styleUrl>
+		<Point>
+			<coordinates>123.8963640730515,10.33953477206527,138.3480517344394</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="04BF1A0B084351584758">
+		<name>Untitled path</name>
+		<LookAt>
+			<longitude>123.9190181576011</longitude>
+			<latitude>10.3437457311615</latitude>
+			<altitude>21.36774308137618</altitude>
+			<heading>11.21810724156773</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>13758.21704649366</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0173AFA28D43514DAAB8</styleUrl>
+		<LineString>
+			<coordinates>
+				123.9338287516132,10.32627420816005,0 123.9335899086501,10.32606992340031,0 123.933189035423,10.32576681141036,0 123.9325290034011,10.32518217414292,0 123.9319137683013,10.32453428644662,0 123.9313283272871,10.32369832422794,0 123.9291134057149,10.32021475566857,0 123.9290487642236,10.32016496748427,0 123.9286846909043,10.32026557231112,0 123.9278398782882,10.32058415793649,0 123.9270857920553,10.32076922132556,0 123.9260709357521,10.32052154291266,0 123.9260264144865,10.32051327301667,0 123.9258217843833,10.32116427148661,0 123.9253606606674,10.32194761277725,0 123.9246963613226,10.32272970909749,0 123.9242943488914,10.32315883587962,0 123.923523847029,10.32427363267945,0 123.923129534192,10.32470069587516,0 123.9225385237639,10.32622622071051,0 123.9219229536357,10.32747996229966,0 123.9217785044575,10.32755412988008,0 123.9215239177029,10.32753119397722,0 123.9209674733668,10.32723699573279,0 123.92039908438,10.32682607067355,0 123.9197101403846,10.32565380277416,0 123.9195844411979,10.32552307661175,0 123.9192899839152,10.32542971053578,0 123.9188469030338,10.32555401061272,0 123.9172971828318,10.32596830826248,0 123.9169864058574,10.32598676548847,0 123.9167028317486,10.32583822199256,0 123.9156300097956,10.32471627213968,0 123.9141207330588,10.32317990154217,0 123.9134144847689,10.32245315650592,0 123.9129184445206,10.32195377204591,0 123.9122183659162,10.32150752782977,0 123.9107770400617,10.32063878903191,0 123.9094981306915,10.32281749577324,0 123.9076527833442,10.32580385979699,0 123.9074568227648,10.32602819691685,0 123.9063836994081,10.32685253448569,0 123.9047116115107,10.32782900196823,0 123.8993295745012,10.33055036315808,0 123.8980985255472,10.33119219816626,0 123.8983669322854,10.33145324860214,0 123.8987866345991,10.3316802698675,0 123.8988561673798,10.33200730908205,0 123.8986013401211,10.33226908833764,0 123.8981319508871,10.3324173101971,0 123.8969911341963,10.33352259432465,0 123.8965598500602,10.33407359207973,0 123.896555517237,10.33431614587563,0 123.896680016653,10.33456551192126,0 123.8969275187306,10.3348013562719,0 123.8970634184918,10.3349905780399,0 123.8970115213922,10.33540689480348,0 123.8970487497312,10.3359226270086,0 123.8971225998761,10.33660483262809,0 123.8970262092123,10.3371102883806,0 123.8967215714894,10.33787856983095,0 123.8965295671368,10.33889340491754,0 123.8965498324922,10.33951190866358,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+</Document>
+</kml>
